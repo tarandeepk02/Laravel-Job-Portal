@@ -1,66 +1,241 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Laravel Job Portal
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A web-based Job Portal developed using the Laravel PHP framework. The application connects employers with jobseekers and provides an administrative panel to manage users, job listings, categories, applications, and website settings.
 
-## About Laravel
+## Features
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### Administrator
+- Admin authentication and dashboard
+- Manage registered users
+- Manage job categories
+- Approve and reject job listings
+- Manage job applications
+- Manage website settings
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### Employer
+- Employer registration and login
+- Manage company profile
+- Create, edit, and manage job listings
+- View received job applications
+- Update application status
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### Jobseeker
+- User registration and login
+- Browse and search job listings
+- Apply for jobs
+- Upload resumes
+- Save jobs
+- View application history
 
-## Learning Laravel
+## Technologies Used
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Laravel
+- PHP
+- MySQL / MariaDB
+- HTML5
+- CSS3
+- JavaScript
+- Laravel Blade Templates
+- Composer
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## System Requirements
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Before installing the project, ensure that the following software is installed:
 
-## Laravel Sponsors
+- PHP 8.3 or higher
+- Composer
+- MySQL or MariaDB
+- Git
+- XAMPP or another local development environment
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+## Installation and Setup
 
-### Premium Partners
+### Step 1: Clone the Repository
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+Open a terminal and execute:
 
-## Contributing
+```bash
+git clone https://github.com/tarandeepk02/Laravel-Job-Portal.git
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Navigate to the project directory:
 
-## Code of Conduct
+```bash
+cd Laravel-Job-Portal
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Step 2: Configure the Environment
 
-## Security Vulnerabilities
+Create a copy of the `.env.example` file.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+For Windows Command Prompt:
 
-## License
+```cmd
+copy .env.example .env
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+For Git Bash, Linux, or macOS:
+
+```bash
+cp .env.example .env
+```
+
+### Step 3: Create the Database
+
+Start MySQL from the XAMPP Control Panel.
+
+Open phpMyAdmin:
+
+http://localhost/phpmyadmin/
+
+Create a new empty database named:
+
+```sql
+CREATE DATABASE jobportal_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+```
+
+### Step 4: Configure Database Credentials
+
+Open the `.env` file and update the following configuration:
+
+```env
+APP_NAME="Job Portal"
+APP_ENV=local
+APP_DEBUG=true
+APP_URL=http://127.0.0.1:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=jobportal_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Update the database username and password according to your local environment.
+
+### Step 5: Install Composer Dependencies
+
+```bash
+composer install
+```
+
+### Step 6: Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### Step 7: Clear Application Cache
+
+```bash
+php artisan optimize:clear
+```
+
+### Step 8: Run Database Migrations
+
+Execute the following command to create the required database tables:
+
+```bash
+php artisan migrate
+```
+
+### Step 9: Run Database Seeders
+
+Execute the following command to populate the database with demonstration records:
+
+```bash
+php artisan db:seed
+```
+
+The seeders provide sample administrator accounts, users, job categories, job listings, job applications, saved jobs, and website settings.
+
+No manual SQL file import is required.
+
+### Step 10: Create Storage Link
+
+```bash
+php artisan storage:link
+```
+
+This creates a symbolic link for publicly accessible storage files.
+
+### Step 11: Start the Application
+
+```bash
+php artisan serve
+```
+
+Open the following URL in your browser:
+
+http://127.0.0.1:8000/
+
+The application should now be ready to use.
+
+## Demonstration Accounts
+
+The database seeders provide demonstration accounts for testing the application.
+
+| Role | Email | Password |
+|------|-------|----------|
+| Administrator | admin@codewithtaran.com | Jobportal123# |
+| Employer | employer@gmail.com | Jobportal123# |
+| Jobseeker | jobseeker@gmail.com | Jobportal123# |
+
+These credentials are intended for demonstration only.
+
+## Database Structure
+
+The application uses Laravel migrations to manage its database structure.
+
+The database includes the following tables:
+
+- admins
+- users
+- employers
+- categories
+- jobs
+- job_applications
+- saved_jobs
+- contacts
+- settings
+- password_resets
+- personal_access_tokens
+- failed_jobs
+- migrations
+
+## Project Structure
+
+```text
+Laravel-Job-Portal/
++-- app/
+¦   +-- Http/
+¦   +-- Models/
+¦   +-- Providers/
++-- bootstrap/
++-- config/
++-- database/
+¦   +-- migrations/
+¦   +-- seeders/
++-- public/
++-- resources/
+¦   +-- views/
++-- routes/
++-- storage/
++-- tests/
++-- .env.example
++-- .gitignore
++-- artisan
++-- composer.json
++-- composer.lock
++-- README.md
+```
+
+### Application Cache Issues
+
+```bash
+php artisan optimize:clear
+```
+
