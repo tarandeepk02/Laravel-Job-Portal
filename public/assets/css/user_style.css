@@ -1,0 +1,57 @@
+.dashboard-page {
+        background: #f7f9f8;
+        min-height: 100vh;
+    }
+
+    .dashboard-card {
+        border: 1px solid #e9ecef;
+        border-radius: 12px;
+        background: #fff;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        font-size: 22px;
+    }
+
+    .quick-action {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 15px;
+        border: 1px solid #e9ecef;
+        border-radius: 10px;
+        color: #212529;
+        text-decoration: none;
+        transition: 0.2s;
+    }
+
+    .quick-action:hover {
+        border-color: #18bc9c;
+        background: #e8f8f4;
+        color: #18bc9c;
+    }
+
+    .job-item {
+        padding: 18px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .job-item:last-child {
+        border-bottom: 0;
+    }
+	
+	.dash-card .card-header
+	{
+	border-radius: 12px 12px 0px 0px;
+	}
+	
+	.dash-card .table-responsive
+	{
+	border-radius: 0px 0px 6px 6px;
+	}

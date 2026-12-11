@@ -1,0 +1,6 @@
+@include('includes.header')
+@stack('styles')
+@yield('content')
+@stack('modals')
+@include('includes.footer')
+@stack('scripts')

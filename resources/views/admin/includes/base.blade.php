@@ -1,0 +1,8 @@
+@include('admin.includes.header')
+@include('admin.includes.sidebar')
+@include('admin.includes.nav')
+@stack('styles')
+@yield('content')
+@stack('modals')
+@include('admin.includes.footer')
+@stack('scripts')
