@@ -178,10 +178,10 @@ The application should now be ready to use.
 
 The database seeders provide demonstration accounts for testing the application.
 
-| Role | Email | Password |
-|------|-------|----------|
-| Administrator | admin@codewithtaran.com | Jobportal123# |
-| Employer | employer@gmail.com | Jobportal123# |
-| Jobseeker | jobseeker@gmail.com | Jobportal123# |
+| Role | Login URL | Email | Password |
+|------|-----------|-------|----------|
+| Administrator | [Admin Login](http://127.0.0.1:8000/admin/login) | admin@codewithtaran.com | Jobportal123# |
+| Employer | [Employer Login](http://127.0.0.1:8000/login) | employer@gmail.com | Jobportal123# |
+| Jobseeker | [Jobseeker Login](http://127.0.0.1:8000/login) | jobseeker@gmail.com | Jobportal123# |
 
 These credentials are intended for demonstration only.
