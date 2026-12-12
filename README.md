@@ -96,6 +96,8 @@ CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
 ```
 
+You can create database directly from phpMyAdmin as well. 
+
 ### Step 4: Configure Database Credentials
 
 Open the `.env` file and update the following configuration:
@@ -105,6 +107,7 @@ APP_NAME="Job Portal"
 APP_ENV=local
 APP_DEBUG=true
 APP_URL=http://127.0.0.1:8000
+ASSET_URL=http://127.0.0.1:8000
 
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -114,7 +117,7 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Update the database username and password according to your local environment.
+Update the database username and password according to your local environment. You can also keep the different name for database. 
 
 ### Step 5: Install Composer Dependencies
 
